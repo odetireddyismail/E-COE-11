@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "inserting-data-testing-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/insertingDataTesting/InsertingDataTestingWebPart.js",
+          "manifest": "./src/webparts/insertingDataTesting/InsertingDataTestingWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "InsertingDataTestingWebPartStrings": "lib/webparts/insertingDataTesting/loc/{locale}.js"
+  }
+}
